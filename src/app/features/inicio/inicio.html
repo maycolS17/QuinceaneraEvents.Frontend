@@ -1,125 +1,188 @@
 <section>
-    <!-- HERO-->
-     <img class="h-48 w-96 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="Fondo" />
-     <h1>Creamos momentos inolvidables</h1>
-     <p>texto breve de presentacion de la empresa, organizacion y realizamos eventos sociales a tu medida</p>
-     <button>conoce nuestros eventos</button>
-     <button>Contáctanos</button>
+  <!-- HERO-->
+  <img class="h-48 w-96 object-cover" src="/assets/images/Fondo.jpeg" alt="Fondo" />
+  <h1>Creamos momentos inolvidables</h1>
+  <p>
+    texto breve de presentacion de la empresa, organizacion y realizamos eventos sociales a tu
+    medida
+  </p>
+  <a routerLink="/eventos" class="inline-block rounded-full bg-blue-500 text-white hover:bg-blue-600 px-6 py-2">conoce nuestros eventos</a>
+  <a routerLink="/contacto" class="inline-block rounded-full bg-gray-500 text-white hover:bg-gray-600 px-6 py-2">Contáctanos</a>
 </section>
 
 <section>
-    <!--SOBRE NOSOTROS-->
-    <h2>Sobre Nosotros</h2>
-    <img class="h-48 w-96 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="Fondo" />
-    <p>texto descriptivo breve sobre la empresa, su experiencia y su forma de trabajar. dos o tres lineas como maximo</p>
-    <button>Conócenos</button>
+  <!--SOBRE NOSOTROS-->
+  <h2>Sobre Nosotros</h2>
+  <img class="h-48 w-96 object-cover" src="/assets/images/Fondo.jpeg" alt="Fondo" />
+  <p>
+    texto descriptivo breve sobre la empresa, su experiencia y su forma de trabajar. dos o tres
+    lineas como maximo
+  </p>
+  <a routerLink="/nosotros" class="inline-block rounded-full bg-blue-500 text-white hover:bg-blue-600 px-6 py-2">Conócenos</a>
 </section>
 
-<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 max-w-7xl mx-auto">
-    <!--NUESTROS EVENTOS-->
-    <div class="flex justify-center">
-        <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!'} }">
-            <ng-template #header>
-                <div class="relative">
-                    <img class="w-full max-h-42 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="user header">
-                </div>
-            </ng-template>
-            <ng-template #title>
-                <span class="font-bold text-xl">Matrimonios</span>
-            </ng-template>
-            <div class="space-y-4">
-                <p>Texto descriptivo breve</p>
-            </div>
-            <ng-template #footer>
-                <button type="button" pButton class="flex-1">
-                    <svg data-p-icon="globe"></svg>
-                    Ver Detalles
-                </button>
-            </ng-template>
-        </p-card>
+<p-divider />
+
+<section
+  class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 max-w-7xl mx-auto"
+>
+  <!--NUESTROS EVENTOS-->
+  <h2>Nuestros Eventos</h2>
+  <div class="flex justify-center">
+    <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!' } }">
+      <ng-template #header>
+        <div class="relative">
+          <img
+            class="w-full max-h-42 object-cover"
+            src="/assets/images/Fondo.jpeg"
+            alt="user header"
+          />
+        </div>
+      </ng-template>
+      <ng-template #title>
+        <span class="font-bold text-xl">Matrimonios</span>
+      </ng-template>
+      <div class="space-y-4">
+        <p>Texto descriptivo breve</p>
+      </div>
+      <ng-template #footer>
+        <a routerLink="/eventos/matrimonios" type="button" pButton class="flex-1">
+          <svg data-p-icon="globe"></svg>
+          Ver Detalles
+        </a>
+      </ng-template>
+    </p-card>
+  </div>
+  <div class="flex justify-center">
+    <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!' } }">
+      <ng-template #header>
+        <div class="relative">
+          <img
+            class="w-full max-h-42 object-cover"
+            src="/assets/images/Fondo.jpeg"
+            alt="user header"
+          />
+        </div>
+      </ng-template>
+      <ng-template #title>
+        <span class="font-bold text-xl">Quinceañeros</span>
+      </ng-template>
+      <div class="space-y-4">
+        <p>Texto descriptivo breve</p>
+      </div>
+      <ng-template #footer>
+        <a routerLink="/eventos/quinceaneros" type="button" pButton class="flex-1">
+          <svg data-p-icon="globe"></svg>
+          Ver Detalles
+        </a>
+      </ng-template>
+    </p-card>
+  </div>
+  <div class="flex justify-center">
+    <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!' } }">
+      <ng-template #header>
+        <div class="relative">
+          <img
+            class="w-full max-h-42 object-cover"
+            src="/assets/images/Fondo.jpeg"
+            alt="user header"
+          />
+        </div>
+      </ng-template>
+      <ng-template #title>
+        <span class="font-bold text-xl">Bautizos</span>
+      </ng-template>
+      <div class="space-y-4">
+        <p>Texto descriptivo breve</p>
+      </div>
+      <ng-template #footer>
+        <a routerLink="/eventos/bautizos" type="button" pButton class="flex-1">
+          <svg data-p-icon="globe"></svg>
+          Ver Detalles
+        </a>
+      </ng-template>
+    </p-card>
+  </div>
+  <div class="flex justify-center">
+    <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!' } }">
+      <ng-template #header>
+        <div class="relative">
+          <img
+            class="w-full max-h-42 object-cover"
+            src="/assets/images/Fondo.jpeg"
+            alt="user header"
+          />
+        </div>
+      </ng-template>
+      <ng-template #title>
+        <span class="font-bold text-xl">Promociones</span>
+      </ng-template>
+      <div class="space-y-4">
+        <p>Texto descriptivo breve</p>
+      </div>
+      <ng-template #footer>
+        <a routerLink="/eventos/promociones" type="button" pButton class="flex-1">
+          <svg data-p-icon="globe"></svg>
+          Ver Detalles
+        </a>
+      </ng-template>
+    </p-card>
+  </div>
+  <div class="flex justify-center">
+    <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!' } }">
+      <ng-template #header>
+        <div class="relative">
+          <img
+            class="w-full max-h-42 object-cover"
+            src="/assets/images/Fondo.jpeg"
+            alt="user header"
+          />
+        </div>
+      </ng-template>
+      <ng-template #title>
+        <span class="font-bold text-xl">cumpleaños</span>
+      </ng-template>
+      <div class="space-y-4">
+        <p>Texto descriptivo breve</p>
+      </div>
+      <ng-template #footer>
+        <a routerLink="/eventos/cumpleanos" type="button" pButton class="flex-1">
+          <svg data-p-icon="globe"></svg>
+          Ver Detalles
+        </a>
+      </ng-template>
+    </p-card>
+  </div>
+</section>
+
+<p-divider />
+
+<section class="max-w-6xl mx-auto p-4">
+  <!--Nuestros trabajos-->
+  <h2>Nuestros trabajos</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+    <div>
+      <img
+        class="w-64 aspect-3/2 object-cover rounded-lg"
+        src="/assets/images/Fondo.jpeg"
+        alt="Nuestros trabajos"
+      />
     </div>
-    <div class="flex justify-center">
-        <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!'} }">
-            <ng-template #header>
-                <div class="relative">
-                    <img class="w-full max-h-42 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="user header">
-                </div>
-            </ng-template>
-            <ng-template #title>
-                <span class="font-bold text-xl">Quinceañeros</span>
-            </ng-template>
-            <div class="space-y-4">
-                <p>Texto descriptivo breve</p>
-            </div>
-            <ng-template #footer>
-                <button type="button" pButton class="flex-1">
-                    <svg data-p-icon="globe"></svg>
-                    Ver Detalles
-                </button>
-            </ng-template>
-        </p-card>
+    <div class="grid grid-cols-2 gap-4">
+      <img class="aspect-square" src="/assets/images/Fondo.jpeg" alt="Trabajo 1" />
+      <img class="aspect-square" src="/assets/images/Fondo.jpeg" alt="Trabajo 2" />
+      <img class="aspect-square" src="/assets/images/Fondo.jpeg" alt="Trabajo 3" />
+      <img class="aspect-square" src="/assets/images/Fondo.jpeg" alt="Trabajo 4" />
     </div>
-    <div class="flex justify-center">
-        <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!'} }">
-            <ng-template #header>
-                <div class="relative">
-                    <img class="w-full max-h-42 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="user header">
-                </div>
-            </ng-template>
-            <ng-template #title>
-                <span class="font-bold text-xl">Bautizos</span>
-            </ng-template>
-            <div class="space-y-4">
-                <p>Texto descriptivo breve</p>
-            </div>
-            <ng-template #footer>
-                <button type="button" pButton class="flex-1">
-                    <svg data-p-icon="globe"></svg>
-                    Ver Detalles
-                </button>
-            </ng-template>
-        </p-card>
-    </div>
-    <div class="flex justify-center">
-        <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!'} }">
-            <ng-template #header>
-                <div class="relative">
-                    <img class="w-full max-h-42 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="user header">
-                </div>
-            </ng-template>
-            <ng-template #title>
-                <span class="font-bold text-xl">Promociones</span>
-            </ng-template>
-            <div class="space-y-4">
-                <p>Texto descriptivo breve</p>
-            </div>
-            <ng-template #footer>
-                <button type="button" pButton class="flex-1">
-                    <svg data-p-icon="globe"></svg>
-                    Ver Detalles
-                </button>
-            </ng-template>
-        </p-card>
-    </div>
-    <div class="flex justify-center">
-        <p-card class="max-w-sm w-full overflow-hidden" [pt]="{ body: { class: 'pt-16!'} }">
-            <ng-template #header>
-                <div class="relative">
-                    <img class="w-full max-h-42 object-cover" src="/src/app/assets/images/Fondo.jpeg" alt="user header">
-                </div>
-            </ng-template>
-            <ng-template #title>
-                <span class="font-bold text-xl">cumpleaños</span>
-            </ng-template>
-            <div class="space-y-4">
-                <p>Texto descriptivo breve</p>
-            </div>
-            <ng-template #footer>
-                <button type="button" pButton class="flex-1">
-                    <svg data-p-icon="globe"></svg>
-                    Ver Detalles
-                </button>
-            </ng-template>
-        </p-card>
+  </div>
+  <a routerLink="/galeria" class="inline-block mx-auto rounded-full bg-blue-500 text-white hover:bg-blue-600 px-6 py-2">Ver Galería</a>
+</section>
+
+<section>
+    <!--CONTACTANOS-->
+    <div class="text-center bg-gray-600 text-black">
+        <h2>¿Planeas un evento especial?</h2>
+        <p>Cuentanos tu idea y te ayudamos hacerla realidad</p>
+        <a routerLink="/contacto" class="inline-block mx-auto rounded-full bg-blue-500 text-white hover:bg-blue-600 px-6 py-2">Solicitar Información</a>
     </div>
 </section>
